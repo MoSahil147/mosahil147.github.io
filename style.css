@@ -723,9 +723,10 @@ a { color: inherit; }
 }
 
 .nav-container a:hover { color: var(--text); transform: none; }
-.nav-container a.is-active { color: var(--gold); }
+.nav-container a.is-active { color: var(--gold); transform: translateY(-2px) scale(1.06); }
 .nav-container a:hover::after,
 .nav-container a.is-active::after { transform: scaleX(1); }
+.nav-container a.is-active::after { height: 2px; }
 
 .nav-toggle {
   display: none;
@@ -809,22 +810,29 @@ a { color: inherit; }
 }
 .hero-title .gold { color: var(--gold); }
 
+.hero-tagline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.65rem;
+  margin-bottom: 2rem;
+}
 .hero-role {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  font-size: clamp(1.05rem, 2.1vw, 1.45rem);
   letter-spacing: -0.01em;
   color: var(--gold);
-  margin-bottom: 0.35rem;
 }
-
-.hero-sub {
+.hero-detail {
   color: var(--muted);
-  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+  font-size: clamp(0.92rem, 1.5vw, 1.05rem);
   letter-spacing: 0.02em;
-  margin-bottom: 2rem;
 }
-.hero-sub .sep { color: var(--gold); margin: 0 0.35rem; }
+.tagline-sep {
+  color: var(--gold);
+  opacity: 0.55;
+}
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
 
@@ -993,7 +1001,12 @@ a { color: inherit; }
   font-size: 1.02rem;
   line-height: 1.75;
   max-width: 62ch;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
+}
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
 }
 
 .facts {
@@ -1596,6 +1609,9 @@ body.cursor-hover .cursor-ring {
     padding-bottom: 1.75rem;
   }
   .hero-foot-note {
+    display: none;
+  }
+  .hero-role + .tagline-sep {
     display: none;
   }
 }

@@ -29,7 +29,7 @@
   <meta property="og:image:height" content="630" />
 
   <!-- CSS -->
-  <link rel="stylesheet" href="style.css?v=20261220" />
+  <link rel="stylesheet" href="style.css?v=20261220e" />
 </head>
 
 <body>
@@ -68,8 +68,13 @@
           <span class="line"><span>Sahil</span></span>
           <span class="line"><span class="gold">Mohapatra</span></span>
         </h1>
-        <p class="hero-role">AI/ML Engineer @ Infinia Technologies</p>
-        <p class="hero-sub">LLM · RAG · Agentic AI <span class="sep">|</span> BITS Pilani CS ’26</p>
+        <p class="hero-tagline">
+          <span class="hero-role">AI/ML Engineer @ Infinia Technologies</span>
+          <span class="tagline-sep" aria-hidden="true">|</span>
+          <span class="hero-detail">LLM · RAG · Agentic AI</span>
+          <span class="tagline-sep" aria-hidden="true">|</span>
+          <span class="hero-detail">BITS Pilani CS ’26</span>
+        </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">Explore Projects</a>
           <a class="btn btn-ghost" href="#contact">Get in Touch</a>
@@ -117,29 +122,15 @@
           <span class="white-text">I AM SAHIL MOHAPATRA</span>, a Computer Science graduate from
           <span class="highlight">BITS PILANI, DUBAI CAMPUS</span>.
           Here, you can explore the projects I have worked on.
+          Explore my projects and know me well!
         </p>
         <p class="about-body">
           Currently working as an AI/ML Engineer at Infinia Technologies, Abu Dhabi.
-          Previously a Backend AI/ML Intern at ODeX Global, Dubai.
         </p>
-        <dl class="facts">
-          <div class="fact">
-            <dt>10</dt>
-            <dd>Projects built</dd>
-          </div>
-          <div class="fact">
-            <dt>3</dt>
-            <dd>Industry roles</dd>
-          </div>
-          <div class="fact">
-            <dt>1st</dt>
-            <dd>ACM Hackathon 2022</dd>
-          </div>
-          <div class="fact">
-            <dt>’26</dt>
-            <dd>BITS Pilani CS</dd>
-          </div>
-        </dl>
+        <div class="about-actions">
+          <a class="btn btn-primary" href="#projects">See My Projects</a>
+          <a class="btn btn-ghost" href="https://github.com/MoSahil147" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </div>
   </section>
@@ -215,6 +206,21 @@
 
       <article class="project-card">
         <figure class="project-media">
+          <img src="assets/images/projects/FineTune.jpeg" alt="LLM Fine Tuning" loading="lazy" decoding="async" />
+        </figure>
+        <div class="project-info">
+          <p class="project-tags">LoRA · PEFT · TRL</p>
+          <h3 class="project-title">LLM Fine-Tuning with LoRA</h3>
+          <p class="project-desc">LoRA fine-tuning of Falcon-RW-1B using PEFT and TRL.</p>
+          <div class="project-links">
+            <a href="https://github.com/MoSahil147/LLM-Fine-Tuning-with-LoRA-on-Falcon-RW-1B" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://drive.google.com/file/d/1-IIDlp384wmOZuTl_kF7Fmwo5AAUueJ8/view" target="_blank" rel="noopener">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <figure class="project-media">
           <img src="assets/images/projects/Scuba.jpeg" alt="Scuba-Doo" loading="lazy" decoding="async" />
         </figure>
         <div class="project-info">
@@ -231,36 +237,6 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/football.jpeg" alt="FootballNotch" loading="lazy" decoding="async" />
-        </figure>
-        <div class="project-info">
-          <p class="project-tags">macOS App</p>
-          <h3 class="project-title">FootballNotch</h3>
-          <p class="project-desc">Native macOS menu-bar app turning the camera notch into a live football score overlay.</p>
-          <div class="project-links">
-            <a href="https://github.com/MoSahil147/Football-Notch-for-MacBook" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://drive.google.com/file/d/14KDv4AcZTrI2eGyP8Pb0yA9WMKGmuNrX/view?usp=share_link" target="_blank" rel="noopener">Demo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <figure class="project-media">
-          <img src="assets/images/projects/FineTune.jpeg" alt="LLM Fine Tuning" loading="lazy" decoding="async" />
-        </figure>
-        <div class="project-info">
-          <p class="project-tags">LoRA · PEFT · TRL</p>
-          <h3 class="project-title">LLM Fine-Tuning with LoRA</h3>
-          <p class="project-desc">LoRA fine-tuning of Falcon-RW-1B using PEFT and TRL.</p>
-          <div class="project-links">
-            <a href="https://github.com/MoSahil147/LLM-Fine-Tuning-with-LoRA-on-Falcon-RW-1B" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://drive.google.com/file/d/1-IIDlp384wmOZuTl_kF7Fmwo5AAUueJ8/view" target="_blank" rel="noopener">Demo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <figure class="project-media">
           <img src="assets/images/projects/pic1.jpg" alt="Predictive Analysis" loading="lazy" decoding="async" />
         </figure>
         <div class="project-info">
@@ -271,6 +247,21 @@
             <a href="https://github.com/MoSahil147/Predictive-Analysis-of-Social-Media" target="_blank" rel="noopener">GitHub</a>
             <a href="https://mosahil147.github.io/Predictive-Analysis-of-Social-Media/frontend/index.html" target="_blank" rel="noopener">Website</a>
             <a href="https://drive.google.com/file/d/1FbQC_zwrcD23-O_6c0lYkQPzgg41lcmm/view" target="_blank" rel="noopener">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/football.jpeg" alt="FootballNotch" loading="lazy" decoding="async" />
+        </figure>
+        <div class="project-info">
+          <p class="project-tags">macOS App</p>
+          <h3 class="project-title">FootballNotch</h3>
+          <p class="project-desc">Native macOS menu-bar app turning the camera notch into a live football score overlay.</p>
+          <div class="project-links">
+            <a href="https://github.com/MoSahil147/Football-Notch-for-MacBook" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://drive.google.com/file/d/14KDv4AcZTrI2eGyP8Pb0yA9WMKGmuNrX/view?usp=share_link" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
       </article>
@@ -523,6 +514,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
-  <script src="main.js?v=20261220"></script>
+  <script src="main.js?v=20261220e"></script>
 </body>
 </html>

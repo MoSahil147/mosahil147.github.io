@@ -42,6 +42,26 @@
 
   /* ---------- Scroll progress + nav state ---------- */
   const progress = document.querySelector('.scroll-progress');
+  const navLinks = Array.from(document.querySelectorAll('.nav-container a'));
+  const sectionEls = Array.from(document.querySelectorAll('main section[id]'));
+
+  function updateActiveNav(y) {
+    const probe = y + window.innerHeight * 0.45;
+    let currentId = null;
+    sectionEls.forEach((sec) => {
+      if (sec.offsetTop <= probe) currentId = sec.id;
+    });
+    navLinks.forEach((a) => {
+      const isCurrent = Boolean(currentId) && a.getAttribute('href') === `#${currentId}`;
+      a.classList.toggle('is-active', isCurrent);
+      if (isCurrent) {
+        a.setAttribute('aria-current', 'true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+
   function onScroll() {
     const y = window.scrollY || window.pageYOffset || 0;
     if (nav) nav.classList.toggle('is-scrolled', y > 40);
@@ -50,6 +70,7 @@
       const ratio = max > 0 ? Math.min(y / max, 1) : 0;
       progress.style.transform = `scaleX(${ratio})`;
     }
+    updateActiveNav(y);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
@@ -109,7 +130,7 @@
       .from('.nav-logo, .nav-container a', { y: -18, autoAlpha: 0, duration: 0.6, stagger: 0.03 }, 0)
       .from('.hero-video', { scale: 1.14, duration: 1.9, ease: 'power2.out' }, 0)
       .from('.hero-title .line > span', { yPercent: 115, duration: 0.9, stagger: 0.08 }, 0.1)
-      .from('.hero-role, .hero-sub, .hero-actions, .hero-foot', { y: 22, autoAlpha: 0, duration: 0.7, stagger: 0.07 }, 0.3);
+      .from('.hero-tagline, .hero-actions, .hero-foot', { y: 22, autoAlpha: 0, duration: 0.7, stagger: 0.07 }, 0.3);
 
     gsap.to('.hero-inner, .hero-foot', {
       yPercent: -14,
@@ -179,18 +200,6 @@
       stagger: 0.1,
       ease: 'power3.out',
       scrollTrigger: { trigger: '.contact', start: 'top 75%', once: true }
-    });
-
-    /* Active nav link */
-    document.querySelectorAll('main section[id]').forEach((sec) => {
-      const link = document.querySelector(`.nav-container a[href="#${sec.id}"]`);
-      if (!link) return;
-      ScrollTrigger.create({
-        trigger: sec,
-        start: 'top 45%',
-        end: 'bottom 45%',
-        onToggle: (self) => link.classList.toggle('is-active', self.isActive)
-      });
     });
 
     window.addEventListener('load', () => ScrollTrigger.refresh());
