@@ -1035,14 +1035,18 @@ a { color: inherit; }
 /* ---------- Projects ---------- */
 .project-container {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: clamp(1rem, 2vw, 1.5rem);
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1rem, 2vw, 1.75rem);
   max-width: none;
   margin: 0;
 }
 
+.project-card,
+.project-card--lg {
+  grid-column: auto;
+}
+
 .project-card {
-  grid-column: span 2;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1057,10 +1061,6 @@ a { color: inherit; }
   overflow: hidden;
   transition: border-color 0.35s ease, transform 0.35s var(--ease-out), box-shadow 0.35s ease;
 }
-.project-card--lg {
-  grid-column: span 3;
-}
-
 .project-media {
   margin: 0;
   aspect-ratio: 16 / 10;
@@ -1068,7 +1068,7 @@ a { color: inherit; }
   background: #1a1a18;
 }
 .project-card--lg .project-media {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
 }
 .project-card .project-media img,
 .project-card:hover .project-media img {
@@ -1118,7 +1118,7 @@ a { color: inherit; }
   margin-bottom: 0.5rem;
 }
 .project-card--lg .project-title {
-  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
 }
 
 .project-desc {
@@ -1533,10 +1533,6 @@ body.cursor-hover .cursor-ring {
 
 /* ---------- Upgrade responsive ---------- */
 @media (max-width: 1024px) {
-  .project-card,
-  .project-card--lg {
-    grid-column: span 3;
-  }
   .hobbies-container {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1588,9 +1584,8 @@ body.cursor-hover .cursor-ring {
 }
 
 @media (max-width: 640px) {
-  .project-card,
-  .project-card--lg {
-    grid-column: span 6;
+  .project-container {
+    grid-template-columns: 1fr;
   }
   .education-container {
     grid-template-columns: 1fr;
