@@ -1,6 +1,6 @@
 # Sahil Mohapatra: Portfolio
 
-Personal portfolio website of **Sahil Mohapatra**, AI Engineer (LLM, RAG, Agentic AI) and Computer Science undergraduate at BITS Pilani, Dubai Campus.
+Personal portfolio website of **Sahil Mohapatra**, AI/ML Engineer at Infinia Technologies (LLM, RAG, Agentic AI) and Computer Science undergraduate at BITS Pilani, Dubai Campus.
 
  **Live site:** [mosahil147.github.io](https://mosahil147.github.io)
 
@@ -12,7 +12,7 @@ A single-page portfolio built with plain HTML, CSS and JavaScript, with no frame
 
 - **About Me**: quick intro
 - **Projects**: GitFlix, Scuba-Doo, Social Media Content Analysis, Healthcare AI Assistant (RAG), LLM Fine-Tuning with LoRA, Predictive Analysis of Social Media, Music Streaming Platform UI
-- **Experience**: ODeX Global (Backend AI/ML Intern), Skolar EdTech (Full-Stack Web Dev Intern)
+- **Experience**: Infinia Technologies (AI/ML Engineer), ODeX Global (Backend AI/ML Intern), Skolar EdTech (Full-Stack Web Dev Intern)
 - **Education**: BITS Pilani, Dubai Campus
 - **Skills**: languages, frameworks/tools and areas of expertise
 - **Certifications**: courses and hackathon results
