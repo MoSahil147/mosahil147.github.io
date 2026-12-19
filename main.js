@@ -177,7 +177,18 @@
       });
     };
 
-    batchReveal('.project-card');
+    ScrollTrigger.batch('.project-card', {
+      start: 'top 88%',
+      once: true,
+      interval: 0.1,
+      batchMax: 12,
+      onEnter: (batch) =>
+        gsap.fromTo(
+          batch,
+          { y: 22, autoAlpha: 0 },
+          { y: 0, autoAlpha: 1, duration: 0.75, ease: 'power3.out', stagger: 0, overwrite: true }
+        )
+    });
     batchReveal('.experience-item', { stagger: 0.06 });
     batchReveal('.education-item');
     batchReveal('.skill-group', { y: 28, stagger: 0.05 });
