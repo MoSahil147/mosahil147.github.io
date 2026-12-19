@@ -5,3 +5,6 @@ assets/unused/
 
 # Private local notes (never pushed)
 docs/
+
+# Local design tooling artifacts
+.impeccable/

@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sahil Mohapatra – Portfolio</title>
+  <title>Sahil Mohapatra – AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Sahil Mohapatra, AI/ML Engineer at Infinia Technologies building with LLMs, RAG and Agentic AI." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css?family=League+Spartan:400,700|Open+Sans:400,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lenis smooth scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css" />
 
   <!-- Site icon -->
   <link rel="icon" href="assets/images/profile/Sahil.png" type="image/png" />
@@ -29,354 +33,497 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- Navigation -->
-  <nav>
-    <div class="nav-container">
-      <a href="#about">ABOUT ME</a>
-      <a href="#projects">PROJECTS</a>
-      <a href="#experience">EXPERIENCE</a>
-      <a href="#education">EDUCATION</a>
-      <a href="#skills">SKILLS</a>
-      <a href="#certifications">CERTIFICATIONS</a>
-      <a href="#hobbies">HOBBIES</a>
-      <a href="#contact">CONTACT</a>
+  <nav id="nav" class="nav" aria-label="Primary">
+    <a class="nav-logo" href="#top" aria-label="Sahil Mohapatra, back to top">SM<span>.</span></a>
+    <div class="nav-container" id="navMenu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
     </div>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
   </nav>
 
-  <!-- Hero video -->
-  <section class="main-content">
-    <div class="video-container">
-      <video id="mainVideo" autoplay loop muted playsinline>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <video id="mainVideo" class="hero-video" autoplay loop muted playsinline>
         <source src="assets/videos/Website.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
-    </div>
-  </section>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-  <!-- Footer -->
-  <footer>
-    <h1>HI, I AM SAHIL MOHAPATRA</h1>
-    <p>AI/ML Engineer @ Infinia Technologies | LLM · RAG · Agentic AI | BITS Pilani CS ’26</p>
-  </footer>
+      <div class="hero-inner">
+        <h1 class="hero-title">
+          <span class="line"><span>Sahil</span></span>
+          <span class="line"><span class="gold">Mohapatra</span></span>
+        </h1>
+        <p class="hero-role">AI/ML Engineer @ Infinia Technologies</p>
+        <p class="hero-sub">LLM · RAG · Agentic AI <span class="sep">|</span> BITS Pilani CS ’26</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <span class="scroll-cue" aria-hidden="true"><span class="scroll-line"></span>Scroll</span>
+        <span class="hero-foot-note">Portfolio</span>
+      </div>
+    </section>
+
+    <!-- Focus marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">LLM Engineering</span>
+          <span class="marquee-item">RAG Pipelines</span>
+          <span class="marquee-item">Agentic AI</span>
+          <span class="marquee-item">Document Intelligence</span>
+          <span class="marquee-item">Fine-Tuning</span>
+          <span class="marquee-item">Full-Stack AI</span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item">LLM Engineering</span>
+          <span class="marquee-item">RAG Pipelines</span>
+          <span class="marquee-item">Agentic AI</span>
+          <span class="marquee-item">Document Intelligence</span>
+          <span class="marquee-item">Fine-Tuning</span>
+          <span class="marquee-item">Full-Stack AI</span>
+        </div>
+      </div>
+    </div>
 
   <!-- About -->
-  <section id="about" class="about-me reveal">
-    <h1 class="section-title">ABOUT ME</h1>
-    <div class="about-container">
-      <div class="image-container">
+  <section id="about" class="about section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <figure class="about-portrait">
         <img src="assets/images/profile/Sahil.png" alt="Sahil Mohapatra" />
-      </div>
+      </figure>
       <div class="about-content">
-        <p>
+        <p class="about-lead">
           <span class="highlight">HEY</span>,
-          <span class="white-text">I AM SAHIL MOHAPATRA</span>,<br/>
-          A COMPUTER SCIENCE UNDERGRADUATE AT
+          <span class="white-text">I AM SAHIL MOHAPATRA</span>, a Computer Science undergraduate at
           <span class="highlight">BITS PILANI, DUBAI CAMPUS</span>.
-          HERE, YOU CAN EXPLORE THE PROJECTS I HAVE WORKED ON.
+          Here, you can explore the projects I have worked on.
         </p>
+        <p class="about-body">
+          Currently an AI/ML Engineer at Infinia Technologies, Abu Dhabi, working on AI-powered document
+          intelligence, OCR workflows and enterprise AI systems. Previously built production AI document
+          pipelines at ODeX Global, Dubai.
+        </p>
+        <dl class="facts">
+          <div class="fact">
+            <dt>10</dt>
+            <dd>Projects built</dd>
+          </div>
+          <div class="fact">
+            <dt>3</dt>
+            <dd>Industry roles</dd>
+          </div>
+          <div class="fact">
+            <dt>1st</dt>
+            <dd>ACM Hackathon 2022</dd>
+          </div>
+          <div class="fact">
+            <dt>’26</dt>
+            <dd>BITS Pilani CS</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- Projects (UPDATED ONLY HERE) -->
-  <section id="projects" class="projects reveal">
-    <h1 class="section-title">PROJECTS</h1>
+  <!-- Projects -->
+  <section id="projects" class="projects section">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-intro">Ten builds across LLM systems, agentic AI, machine learning and product.</p>
 
     <div class="project-container">
 
-      <div class="project-card">
-        <img src="assets/images/projects/gitflix.png" alt="GitFlix" loading="lazy" decoding="async" />
+      <article class="project-card project-card--lg">
+        <figure class="project-media">
+          <img src="assets/images/projects/gitflix.png" alt="GitFlix" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>GitFlix</h2>
-          <p>Turns any public GitHub repo into a cinematic documentary with animated scenes, commit analytics, a generated narrative and a full soundtrack.</p>
+          <p class="project-tags">Generative AI · Documentary</p>
+          <h3 class="project-title">GitFlix</h3>
+          <p class="project-desc">Turns any public GitHub repo into a cinematic documentary with animated scenes, commit analytics, a generated narrative and a full soundtrack.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/GitFlix" target="_blank">GitHub</a>
-            <a href="https://gitflix.netlify.app/" target="_blank">Website</a>
-            <a href="https://drive.google.com/file/d/1ykPIS7C1Ft4gBRj68RDXLwnRD2NqCXKe/view?usp=share_link" target="_blank">Demo</a>
+            <a href="https://github.com/MoSahil147/GitFlix" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://gitflix.netlify.app/" target="_blank" rel="noopener">Website</a>
+            <a href="https://drive.google.com/file/d/1ykPIS7C1Ft4gBRj68RDXLwnRD2NqCXKe/view?usp=share_link" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/Scuba.jpeg" alt="Scuba-Doo" loading="lazy" decoding="async" />
+      <article class="project-card project-card--lg">
+        <figure class="project-media">
+          <img src="assets/images/projects/spendweiss-preview.png" alt="SpendWeiss" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>Scuba-Doo</h2>
-          <p>Dive safety prediction using ML, weather, marine and live APIs.</p>
+          <p class="project-tags">Multi-Agent · LangGraph</p>
+          <h3 class="project-title">SpendWeiss</h3>
+          <p class="project-desc">Multi-agent LangGraph system for card and spend optimisation, streaming live decision traces to an interactive React frontend.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/Scuba-Doo" target="_blank">GitHub</a>
-            <a href="https://scuba-doo.netlify.app" target="_blank">Website</a>
-            <a href="https://drive.google.com/file/d/1yOZurrKuiOKTXfB6B-N8KqTdviapDhAz/view" target="_blank">Demo</a>
+            <a href="https://github.com/MoSahil147/SpendWeiss" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://spendweiss.netlify.app/" target="_blank" rel="noopener">Website</a>
+            <a href="https://drive.google.com/file/d/1fteBk_qC8iyjZp--A1tdABFJq-jtvKPY/view" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/spendweiss-preview.png" alt="SpendWeiss" loading="lazy" decoding="async" />
+      <article class="project-card project-card--lg">
+        <figure class="project-media">
+          <img src="assets/images/projects/DeepFake.webp" alt="Social Media Content Analysis" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>SpendWeiss</h2>
-          <p>Multi-agent LangGraph system for card and spend optimisation, streaming live decision traces to an interactive React frontend.</p>
+          <p class="project-tags">Multi-Agent · Deepfake Detection</p>
+          <h3 class="project-title">Social Media Content Analysis</h3>
+          <p class="project-desc">Developing a multi-agent AI system that analyses uploaded videos to detect AI-generated or manipulated content and estimate potential virality.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/SpendWeiss" target="_blank">GitHub</a>
-            <a href="https://spendweiss.netlify.app/" target="_blank">Website</a>
-            <a href="https://drive.google.com/file/d/1fteBk_qC8iyjZp--A1tdABFJq-jtvKPY/view" target="_blank">Demo</a>
+            <a href="https://github.com/parina004/socialmedia-content-analysis" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://synthsenses.netlify.app/" target="_blank" rel="noopener">Website</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/DeepFake.webp" alt="Social Media Content Analysis" loading="lazy" decoding="async" />
+      <article id="proj-wellnessai" class="project-card project-card--lg">
+        <figure class="project-media">
+          <img src="assets/images/projects/chat1.jpg" alt="Healthcare AI Assistant using RAG LLMs" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>Social Media Content Analysis</h2>
-          <p>Developing a multi-agent AI system that analyses uploaded videos to detect AI-generated or manipulated content and estimate potential virality.</p>
+          <p class="project-tags">RAG · Agentic AI</p>
+          <h3 class="project-title">Healthcare AI Assistant using RAG LLMs</h3>
+          <p class="project-desc">RAG-based healthcare assistant with agentic appointment routing and query rewriting.</p>
           <div class="project-links">
-            <a href="https://github.com/parina004/socialmedia-content-analysis" target="_blank">GitHub</a>
-            <a href="https://synthsenses.netlify.app/" target="_blank">Website</a>
+            <a href="https://github.com/MoSahil147/Healthcare-AI-Assistant-using-RAG-LLMs" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://docterai.netlify.app/" target="_blank" rel="noopener">Website</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/football.jpeg" alt="FootballNotch" loading="lazy" decoding="async" />
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/Scuba.jpeg" alt="Scuba-Doo" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>FootballNotch</h2>
-          <p>Native macOS menu-bar app turning the camera notch into a live football score overlay.</p>
+          <p class="project-tags">Machine Learning · Live APIs</p>
+          <h3 class="project-title">Scuba-Doo</h3>
+          <p class="project-desc">Dive safety prediction using ML, weather, marine and live APIs.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/Football-Notch-for-MacBook" target="_blank">GitHub</a>
-            <a href="https://drive.google.com/file/d/14KDv4AcZTrI2eGyP8Pb0yA9WMKGmuNrX/view?usp=share_link" target="_blank">Demo</a>
+            <a href="https://github.com/MoSahil147/Scuba-Doo" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://scuba-doo.netlify.app" target="_blank" rel="noopener">Website</a>
+            <a href="https://drive.google.com/file/d/1yOZurrKuiOKTXfB6B-N8KqTdviapDhAz/view" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div id="proj-wellnessai" class="project-card">
-        <img src="assets/images/projects/chat1.jpg" alt="Healthcare AI Assistant using RAG LLMs" loading="lazy" decoding="async" />
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/football.jpeg" alt="FootballNotch" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>Healthcare AI Assistant using RAG LLMs</h2>
-          <p>RAG-based healthcare assistant with agentic appointment routing and query rewriting.</p>
+          <p class="project-tags">macOS App</p>
+          <h3 class="project-title">FootballNotch</h3>
+          <p class="project-desc">Native macOS menu-bar app turning the camera notch into a live football score overlay.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/Healthcare-AI-Assistant-using-RAG-LLMs" target="_blank">GitHub</a>
-            <a href="https://docterai.netlify.app/" target="_blank">Website</a>
+            <a href="https://github.com/MoSahil147/Football-Notch-for-MacBook" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://drive.google.com/file/d/14KDv4AcZTrI2eGyP8Pb0yA9WMKGmuNrX/view?usp=share_link" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/FineTune.jpeg" alt="LLM Fine Tuning" loading="lazy" decoding="async" />
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/FineTune.jpeg" alt="LLM Fine Tuning" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>LLM Fine-Tuning with LoRA</h2>
-          <p>LoRA fine-tuning of Falcon-RW-1B using PEFT and TRL.</p>
+          <p class="project-tags">LoRA · PEFT · TRL</p>
+          <h3 class="project-title">LLM Fine-Tuning with LoRA</h3>
+          <p class="project-desc">LoRA fine-tuning of Falcon-RW-1B using PEFT and TRL.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/LLM-Fine-Tuning-with-LoRA-on-Falcon-RW-1B" target="_blank">GitHub</a>
-            <a href="https://drive.google.com/file/d/1-IIDlp384wmOZuTl_kF7Fmwo5AAUueJ8/view" target="_blank">Demo</a>
+            <a href="https://github.com/MoSahil147/LLM-Fine-Tuning-with-LoRA-on-Falcon-RW-1B" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://drive.google.com/file/d/1-IIDlp384wmOZuTl_kF7Fmwo5AAUueJ8/view" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/pic1.jpg" alt="Predictive Analysis" loading="lazy" decoding="async" />
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/pic1.jpg" alt="Predictive Analysis" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>Predictive Analysis of Social Media</h2>
-          <p>ML-driven dashboard for virality prediction, influencer identification, and misinformation spread analysis.</p>
+          <p class="project-tags">ML · Dashboard</p>
+          <h3 class="project-title">Predictive Analysis of Social Media</h3>
+          <p class="project-desc">ML-driven dashboard for virality prediction, influencer identification, and misinformation spread analysis.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/Predictive-Analysis-of-Social-Media" target="_blank">GitHub</a>
-            <a href="https://mosahil147.github.io/Predictive-Analysis-of-Social-Media/frontend/index.html" target="_blank">Website</a>
-            <a href="https://drive.google.com/file/d/1FbQC_zwrcD23-O_6c0lYkQPzgg41lcmm/view" target="_blank">Demo</a>
+            <a href="https://github.com/MoSahil147/Predictive-Analysis-of-Social-Media" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://mosahil147.github.io/Predictive-Analysis-of-Social-Media/frontend/index.html" target="_blank" rel="noopener">Website</a>
+            <a href="https://drive.google.com/file/d/1FbQC_zwrcD23-O_6c0lYkQPzgg41lcmm/view" target="_blank" rel="noopener">Demo</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/porsche.png" alt="Icons of Porsche Checklist" loading="lazy" decoding="async" />
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/porsche.png" alt="Icons of Porsche Checklist" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>Icons of Porsche Checklist</h2>
-          <p>Fan-made field guide for Icons of Porsche 2026, where every checklist tick adds a brick to a 911 Carrera build, with offline support and shareable plans.</p>
+          <p class="project-tags">Web App · Offline</p>
+          <h3 class="project-title">Icons of Porsche Checklist</h3>
+          <p class="project-desc">Fan-made field guide for Icons of Porsche 2026, where every checklist tick adds a brick to a 911 Carrera build, with offline support and shareable plans.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/Icons-of-Porsche-Checklist" target="_blank">GitHub</a>
-            <a href="https://iop.csk.fyi/" target="_blank">Website</a>
+            <a href="https://github.com/MoSahil147/Icons-of-Porsche-Checklist" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://iop.csk.fyi/" target="_blank" rel="noopener">Website</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="project-card">
-        <img src="assets/images/projects/pic4.jpg" alt="Music Platform" loading="lazy" decoding="async" />
+      <article class="project-card">
+        <figure class="project-media">
+          <img src="assets/images/projects/pic4.jpg" alt="Music Platform" loading="lazy" decoding="async" />
+        </figure>
         <div class="project-info">
-          <h2>Music Streaming Platform UI</h2>
-          <p>Responsive Spotify style frontend UI.</p>
+          <p class="project-tags">Frontend UI</p>
+          <h3 class="project-title">Music Streaming Platform UI</h3>
+          <p class="project-desc">Responsive Spotify style frontend UI.</p>
           <div class="project-links">
-            <a href="https://github.com/MoSahil147/Online-Web-Music-Streaming-Platform" target="_blank">GitHub</a>
-            <a href="https://mosahil147.github.io/Online-Web-Music-Streaming-Platform/" target="_blank">Website</a>
+            <a href="https://github.com/MoSahil147/Online-Web-Music-Streaming-Platform" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://mosahil147.github.io/Online-Web-Music-Streaming-Platform/" target="_blank" rel="noopener">Website</a>
           </div>
         </div>
-      </div>
+      </article>
 
     </div>
   </section>
 
   <!-- Experience -->
-  <section id="experience" class="experience reveal">
-  <h1 class="section-title">EXPERIENCE</h1>
-  <div class="experience-container">
+  <section id="experience" class="experience section">
+    <h2 class="section-title">Experience</h2>
+    <div class="experience-container">
 
-    <div class="experience-item">
-      <h2 class="experience-title">AI/ML ENGINEER</h2>
-      <p class="experience-subtitle">INFINIA TECHNOLOGIES, ABU DHABI</p>
-      <p class="experience-date">OCTOBER 2026 – PRESENT</p>
-      <ul class="experience-details">
-        <li>
-          Working on AI-powered document intelligence and OCR workflows, integrating LLMs, computer vision and structured data extraction. Building modular Python and FastAPI services, integrating MCP servers with 30+ tools and enabling AI assistants to interact with external services and execute document processing operations.
-        </li>
-        <li>
-          Engineering scalable AI solutions involving LLM integrations, Retrieval-Augmented Generation (RAG), vector databases and conversational AI. Exploring prompt engineering, model evaluation and context-aware retrieval to improve extraction accuracy and response reliability.
-        </li>
-        <li>
-          Building full-stack enterprise applications featuring KPI management, interactive dashboards, AI-generated insights, automated reporting and external data integrations. Conducting API security assessments, vulnerability testing and production readiness reviews, alongside backend optimisation, automated testing and deployment.
-        </li>
-      </ul>
+      <article class="experience-item timeline-item">
+        <header class="experience-head">
+          <p class="experience-date">October 2026 – Present</p>
+          <h3 class="experience-title">AI/ML Engineer</h3>
+          <p class="experience-subtitle">Infinia Technologies, Abu Dhabi</p>
+        </header>
+        <ul class="experience-details">
+          <li>
+            Working on AI-powered document intelligence and OCR workflows, integrating LLMs, computer vision and structured data extraction. Building modular Python and FastAPI services, integrating MCP servers with 30+ tools and enabling AI assistants to interact with external services and execute document processing operations.
+          </li>
+          <li>
+            Engineering scalable AI solutions involving LLM integrations, Retrieval-Augmented Generation (RAG), vector databases and conversational AI. Exploring prompt engineering, model evaluation and context-aware retrieval to improve extraction accuracy and response reliability.
+          </li>
+          <li>
+            Building full-stack enterprise applications featuring KPI management, interactive dashboards, AI-generated insights, automated reporting and external data integrations. Conducting API security assessments, vulnerability testing and production readiness reviews, alongside backend optimisation, automated testing and deployment.
+          </li>
+        </ul>
+      </article>
+
+      <article class="experience-item timeline-item">
+        <header class="experience-head">
+          <p class="experience-date">August 2025 – January 2026</p>
+          <h3 class="experience-title">Backend AI/ML Intern</h3>
+          <p class="experience-subtitle">ODeX Global, Dubai</p>
+        </header>
+        <ul class="experience-details">
+          <li>
+            Built a production-grade AI document intelligence pipeline for shipping documents using OpenCV, Tesseract OCR and Groq LLMs, converting multi-page PDFs into schema-validated JSON with 97% field-level accuracy.
+          </li>
+          <li>
+            Designed modular Python and FastAPI services for bounding-box detection and context-aware field extraction, integrating them into a scalable production pipeline and significantly reducing manual verification time and operational turnaround.
+          </li>
+          <li>
+            Engineered a multi-stage confidence-scoring framework spanning OCR, classification and extraction layers, aggregating field, document-type and per-field confidence into a single trust score with automatic review flagging for low-confidence fields.
+          </li>
+          <li>
+            Refined LLM prompts to resolve complex multi-BL document hierarchies (Master/House BL logic) and to filter non-data pages, and led a modular codebase restructure (API, services, prompts, messaging and tests) that improved extraction reliability and feature delivery speed.
+          </li>
+          <li>
+            Explored LoRA fine-tuning of Meta-Llama-3-8B and gpt-oss-20b on domain-curated shipping datasets to strengthen layout awareness and field consistency, and prototyped Retrieval Augmented Generation pipelines involving document chunking, embedding generation and vector storage to evaluate contextual grounding for LLM-based parsing.
+          </li>
+          <li class="experience-links">
+            <a class="inline-link" href="https://drive.google.com/file/d/11rDuOsAoy78VOH-bDYZfPkNnFBA1Ljly/view?usp=share_link" target="_blank" rel="noopener">Certificate</a>
+            <a class="inline-link" href="https://drive.google.com/file/d/1O1rYia5eM4x_D5Gq4m83p0SX7IRzXM9w/view?usp=share_link" target="_blank" rel="noopener">Letter of Appreciation</a>
+          </li>
+        </ul>
+      </article>
+
+      <article class="experience-item timeline-item">
+        <header class="experience-head">
+          <p class="experience-date">June 2024 – August 2024</p>
+          <h3 class="experience-title">Full-Stack Web Development Intern</h3>
+          <p class="experience-subtitle">Skolar EdTech, Bangalore (Remote)</p>
+        </header>
+        <ul class="experience-details">
+          <li>
+            Developed reusable and responsive UI components using HTML and CSS, standardising layouts and styling to reduce redesign effort and improve iteration speed by over 20%.
+          </li>
+          <li>
+            Built and showcased two complete frontend projects, a Photography Portfolio website and an Online Music Streaming UI, delivering production-ready interfaces that improved client demos and strengthened the company’s project portfolio.
+          </li>
+          <li class="experience-links">
+            <a class="inline-link" href="https://drive.google.com/file/d/1-XdQqAfoIIbWVV1MwmKNdBIOWST2f4eR/view" target="_blank" rel="noopener">Certificate</a>
+          </li>
+        </ul>
+      </article>
+
     </div>
-
-    <div class="experience-item">
-      <h2 class="experience-title">BACKEND AI/ML INTERN</h2>
-      <p class="experience-subtitle">ODEX GLOBAL, DUBAI</p>
-      <p class="experience-date">AUGUST 2025 – JANUARY 2026</p>
-      <ul class="experience-details">
-        <li>
-          Built a production-grade AI document intelligence pipeline for shipping documents using OpenCV, Tesseract
-OCR and Groq LLMs, converting multi-page PDFs into schema-validated JSON with 97% field-level accuracy.
-        </li>
-        <li>
-          Designed modular Python and FastAPI services for bounding-box detection and context-aware field
-extraction, integrating them into a scalable production pipeline and significantly reducing manual verification
-time and operational turnaround.
-        </li>
-        <li>
-          Engineered a multi-stage confidence-scoring framework spanning OCR, classification and extraction layers,
-aggregating field, document-type and per-field confidence into a single trust score with automatic review
-flagging for low-confidence fields.
-        </li>
-        <li>
-          Refined LLM prompts to resolve complex multi-BL document hierarchies (Master/House BL logic) and to filter
-non-data pages, and led a modular codebase restructure (API, services, prompts, messaging and tests) that
-improved extraction reliability and feature delivery speed.
-        </li>
-        <li>
-          Explored LoRA fine-tuning of Meta-Llama-3-8B and gpt-oss-20b on domain-curated shipping datasets to
-strengthen layout awareness and field consistency, and prototyped Retrieval Augmented Generation pipelines
-involving document chunking, embedding generation and vector storage to evaluate contextual grounding for
-LLM-based parsing.
-        </li>
-        <li>
-          <a class="inline-link" href="https://drive.google.com/file/d/11rDuOsAoy78VOH-bDYZfPkNnFBA1Ljly/view?usp=share_link" target="_blank">Certificate</a>
-          |
-          <a class="inline-link" href="https://drive.google.com/file/d/1O1rYia5eM4x_D5Gq4m83p0SX7IRzXM9w/view?usp=share_link" target="_blank">Letter of Appreciation</a>
-        </li>
-      </ul>
-    </div>
-
-    <div class="experience-item">
-      <h2 class="experience-title">FULL-STACK WEB DEVELOPMENT INTERN</h2>
-      <p class="experience-subtitle">SKOLAR EDTECH, BANGALORE (REMOTE)</p>
-      <p class="experience-date">JUNE 2024 – AUGUST 2024</p>
-      <ul class="experience-details">
-        <li>
-          Developed reusable and responsive UI components using HTML and CSS, standardising layouts and styling to
-reduce redesign effort and improve iteration speed by over 20%.
-        </li>
-        <li>
-          Built and showcased two complete frontend projects, a Photography Portfolio website and an
-Online Music Streaming UI , delivering production-ready interfaces that improved client demos and
-strengthened the company’s project portfolio.
-        </li>
-        <li>
-          <a class="inline-link" href="https://drive.google.com/file/d/1-XdQqAfoIIbWVV1MwmKNdBIOWST2f4eR/view" target="_blank">Certificate</a>
-        </li>
-      </ul>
-    </div>
-
-  </div>
-</section>
+  </section>
 
   <!-- Education -->
-  <section id="education" class="education reveal">
-    <h1 class="section-title">EDUCATION</h1>
+  <section id="education" class="education section">
+    <h2 class="section-title">Education</h2>
     <div class="education-container">
-      <div class="education-item">
-        <h2 class="education-title">BITS PILANI, DUBAI CAMPUS</h2>
-        <p class="education-subtitle">B.Tech in Computer Science</p>
+      <article class="education-item">
         <p class="education-date">Batch 2026</p>
-      </div>
-      <div class="education-item">
-        <h2 class="education-title">DAV PUBLIC SCHOOL, NAVI MUMBAI</h2>
-        <p class="education-subtitle">Secondary and Higher Secondary</p>
+        <h3 class="education-title">BITS Pilani, Dubai Campus</h3>
+        <p class="education-subtitle">B.Tech in Computer Science</p>
+      </article>
+      <article class="education-item">
         <p class="education-date">Batch 2022</p>
-      </div>
+        <h3 class="education-title">DAV Public School, Navi Mumbai</h3>
+        <p class="education-subtitle">Secondary and Higher Secondary</p>
+      </article>
     </div>
   </section>
 
   <!-- Skills -->
-  <section id="skills" class="skills reveal">
-    <h1 class="section-title">SKILLS</h1>
-    <div class="kv">
-      <p class="kv-line"><span class="kv-key">Languages:</span> <span class="kv-val">Python, Java, SQL, JavaScript, HTML, CSS</span></p>
-      <p class="kv-line"><span class="kv-key">Frameworks/Tools:</span> <span class="kv-val">Git, GitHub, uv, Docker, FastAPI, Streamlit, LangChain, LangGraph, Hugging Face, Ollama,
-      PyTorch, TensorFlow, Scikit-Learn, LightGBM, Kafka, MediaPipe, ReAct Agents, MCP Servers</span></p>
-      <p class="kv-line"><span class="kv-key">Cloud, Deployment &amp; Databases:</span> <span class="kv-val">AWS S3, Render, Netlify, Supabase, SQL Databases, Vector Databases,
-      FAISS, ChromaDB, REST APIs, JSON Schema Validation, Server-Sent Events (SSE)</span></p>
-      <p class="kv-line"><span class="kv-key">AI/ML Areas:</span> <span class="kv-val">Machine Learning, Deep Learning, LLM Fine-Tuning, RAG, Agentic AI, OCR Pipelines, CNN</span></p>
-      <p class="kv-line"><span class="kv-key">Core Concepts:</span> <span class="kv-val">Data Structures and Algorithms, RDBMS Concepts, API Design</span></p>
+  <section id="skills" class="skills section">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 class="skill-key">Languages</h3>
+        <ul class="skill-list">
+          <li>Python</li><li>Java</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-key">Frameworks / Tools</h3>
+        <ul class="skill-list">
+          <li>Git</li><li>GitHub</li><li>uv</li><li>Docker</li><li>FastAPI</li><li>Streamlit</li><li>LangChain</li><li>LangGraph</li><li>Hugging Face</li><li>Ollama</li><li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>LightGBM</li><li>Kafka</li><li>MediaPipe</li><li>ReAct Agents</li><li>MCP Servers</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-key">Cloud, Deployment &amp; Databases</h3>
+        <ul class="skill-list">
+          <li>AWS S3</li><li>Render</li><li>Netlify</li><li>Supabase</li><li>SQL Databases</li><li>Vector Databases</li><li>FAISS</li><li>ChromaDB</li><li>REST APIs</li><li>JSON Schema Validation</li><li>Server-Sent Events (SSE)</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-key">AI/ML Areas</h3>
+        <ul class="skill-list">
+          <li>Machine Learning</li><li>Deep Learning</li><li>LLM Fine-Tuning</li><li>RAG</li><li>Agentic AI</li><li>OCR Pipelines</li><li>CNN</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-key">Core Concepts</h3>
+        <ul class="skill-list">
+          <li>Data Structures and Algorithms</li><li>RDBMS Concepts</li><li>API Design</li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- Certifications -->
-  <section id="certifications" class="certifications reveal">
-    <h1 class="section-title">CERTIFICATIONS</h1>
-    <div class="kv">
-      <ul class="cert-list">
-        <li>
-          <a class="kv-link" href="https://drive.google.com/file/d/1OitGpgxKXm4qlPYAd98g4haHA3x6K9o8/view" target="_blank">1st Place – ACM Hackathon 2022</a>
-        </li>
-        <li>
-          <a class="kv-link" href="https://drive.google.com/file/d/18axOEu29u2TOBjNYgPMiss4hwiOG7tv4/view" target="_blank">Complete Generative AI Course With LangChain and Huggingface (Udemy)</a>
-        </li>
-        <li>
-          <a class="kv-link" href="https://drive.google.com/file/d/1yRiUDSk_JBCkNAqEY0kGm3yCSOnMllxT/view" target="_blank">Complete Agentic AI Bootcamp With LangGraph and LangChain (Udemy)</a>
-        </li>
-        <li>
-          <a class="kv-link" href="https://drive.google.com/file/d/1yRiUDSk_JBCkNAqEY0kGm3yCSOnMllxT/view" target="_blank">Artificial Intelligence A to Z 2025 (Udemy)</a>
-        </li>
-        <li>
-          <a class="kv-link" href="https://drive.google.com/file/d/1qP6joTJgk7UWxTdQ8jVUQBwCYTT5eBFf/view" target="_blank">Top 5 – ACMW Hackathon 2025</a>
-        </li>
-      </ul>
-    </div>
+  <section id="certifications" class="certifications section">
+    <h2 class="section-title">Certifications</h2>
+    <ul class="cert-list">
+      <li class="cert-item">
+        <a class="kv-link" href="https://drive.google.com/file/d/1OitGpgxKXm4qlPYAd98g4haHA3x6K9o8/view" target="_blank" rel="noopener">1st Place – ACM Hackathon 2022</a>
+      </li>
+      <li class="cert-item">
+        <a class="kv-link" href="https://drive.google.com/file/d/18axOEu29u2TOBjNYgPMiss4hwiOG7tv4/view" target="_blank" rel="noopener">Complete Generative AI Course With LangChain and Huggingface (Udemy)</a>
+      </li>
+      <li class="cert-item">
+        <a class="kv-link" href="https://drive.google.com/file/d/1yRiUDSk_JBCkNAqEY0kGm3yCSOnMllxT/view" target="_blank" rel="noopener">Complete Agentic AI Bootcamp With LangGraph and LangChain (Udemy)</a>
+      </li>
+      <li class="cert-item">
+        <a class="kv-link" href="https://drive.google.com/file/d/1yRiUDSk_JBCkNAqEY0kGm3yCSOnMllxT/view" target="_blank" rel="noopener">Artificial Intelligence A to Z 2025 (Udemy)</a>
+      </li>
+      <li class="cert-item">
+        <a class="kv-link" href="https://drive.google.com/file/d/1qP6joTJgk7UWxTdQ8jVUQBwCYTT5eBFf/view" target="_blank" rel="noopener">Top 5 – ACMW Hackathon 2025</a>
+      </li>
+    </ul>
   </section>
 
   <!-- Hobbies -->
-  <section id="hobbies" class="hobbies reveal">
-    <h1 class="section-title">HOBBIES</h1>
+  <section id="hobbies" class="hobbies section">
+    <h2 class="section-title">Hobbies</h2>
     <div class="hobbies-container">
-      <div class="hobby-item"><h2>SCUBA DIVING</h2><p>Open Water Diver certified, exploring life beneath the surface.</p></div>
-      <div class="hobby-item"><h2>PHOTOGRAPHY AND VIDEOGRAPHY</h2><p>Capturing stories through unique perspectives.</p></div>
-      <div class="hobby-item"><h2>PIANO</h2><p>Exploring melodies and enhancing focus.</p></div>
-      <div class="hobby-item"><h2>FITNESS</h2><p>Regular workouts for physical and mental strength.</p></div>
-      <div class="hobby-item"><h2>TECH ENTHUSIAST</h2><p>I love doing creative things, you might have seen it in the <a href="#projects" class="inline-link">Projects</a> section, and I keep doing so, follow my <a href="https://github.com/MoSahil147" target="_blank" class="inline-link">GitHub</a> to know!</p></div>
-      <div class="hobby-item"><h2>TRAVEL</h2><p>Discovering cultures and broadening perspectives.</p></div>
-      <div class="hobby-item"><h2>BUILDING WITH LEGO</h2><p>Piecing together sets for fun and unwinding, one brick at a time.</p></div>
+      <article class="hobby-item">
+        <h3 class="hobby-title">Scuba Diving</h3>
+        <p>Open Water Diver certified, exploring life beneath the surface.</p>
+      </article>
+      <article class="hobby-item">
+        <h3 class="hobby-title">Photography and Videography</h3>
+        <p>Capturing stories through unique perspectives.</p>
+      </article>
+      <article class="hobby-item">
+        <h3 class="hobby-title">Piano</h3>
+        <p>Exploring melodies and enhancing focus.</p>
+      </article>
+      <article class="hobby-item">
+        <h3 class="hobby-title">Fitness</h3>
+        <p>Regular workouts for physical and mental strength.</p>
+      </article>
+      <article class="hobby-item hobby-item--wide">
+        <h3 class="hobby-title">Tech Enthusiast</h3>
+        <p>I love doing creative things, you might have seen it in the <a href="#projects" class="inline-link">Projects</a> section, and I keep doing so, follow my <a href="https://github.com/MoSahil147" target="_blank" rel="noopener" class="inline-link">GitHub</a> to know!</p>
+      </article>
+      <article class="hobby-item">
+        <h3 class="hobby-title">Travel</h3>
+        <p>Discovering cultures and broadening perspectives.</p>
+      </article>
+      <article class="hobby-item">
+        <h3 class="hobby-title">Building with LEGO</h3>
+        <p>Piecing together sets for fun and unwinding, one brick at a time.</p>
+      </article>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="contact reveal">
-    <h1 class="section-title">CONTACT</h1>
-<div class="contact-icons">
-      <a href="https://www.linkedin.com/in/sahil-mohapatra-1a8157248/" target="_blank"><img class="icon" src="assets/images/icons/link.png" alt="LinkedIn" /></a>
-      <a href="mailto:sahilxmohapatra@gmail.com"><img class="icon" src="assets/images/icons/mail.png" alt="Email" /></a>
-      <a href="https://github.com/MoSahil147" target="_blank"><img class="icon" src="assets/images/icons/git.png" alt="GitHub" /></a>
-      <a href="https://www.instagram.com/mosahil.14/" target="_blank"><img class="icon" src="assets/images/icons/insta.png"></a>
-      <a href="https://x.com/mosahil147" target="_blank"><img class="icon" src="assets/images/icons/x.svg" alt="X"></a>
+  <section id="contact" class="contact section">
+    <h2 class="section-title">Contact</h2>
+    <p class="contact-lead">Have an idea, a role or a project in mind? Let’s talk.</p>
+    <a class="contact-email" href="mailto:sahilxmohapatra@gmail.com">sahilxmohapatra@gmail.com</a>
+    <div class="contact-icons">
+      <a href="https://www.linkedin.com/in/sahil-mohapatra-1a8157248/" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="icon" src="assets/images/icons/link.png" alt="" /></a>
+      <a href="mailto:sahilxmohapatra@gmail.com" aria-label="Email"><img class="icon" src="assets/images/icons/mail.png" alt="" /></a>
+      <a href="https://github.com/MoSahil147" target="_blank" rel="noopener" aria-label="GitHub"><img class="icon" src="assets/images/icons/git.png" alt="" /></a>
+      <a href="https://www.instagram.com/mosahil.14/" target="_blank" rel="noopener" aria-label="Instagram"><img class="icon" src="assets/images/icons/insta.png" alt="" /></a>
+      <a href="https://x.com/mosahil147" target="_blank" rel="noopener" aria-label="X"><img class="icon" src="assets/images/icons/x.svg" alt="" /></a>
     </div>
   </section>
+  </main>
 
-  <div class="cursor" id="cursor"></div>
-  <script src="script.js"></script>
+  <!-- Footer -->
+  <footer>
+    <h2>HI, I AM SAHIL MOHAPATRA</h2>
+    <p>AI/ML Engineer @ Infinia Technologies | LLM · RAG · Agentic AI | BITS Pilani CS ’26</p>
+    <p class="footer-note">© 2026 Sahil Mohapatra</p>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Motion libraries (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
