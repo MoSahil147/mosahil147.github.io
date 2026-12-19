@@ -110,10 +110,15 @@
       if (!target) return;
       e.preventDefault();
       closeMenu();
+      const offset = target.id === 'top' ? 0 : -72;
       if (lenis) {
-        lenis.scrollTo(target, { offset: -72 });
+        lenis.scrollTo(target, {
+          offset,
+          duration: 1.4,
+          easing: (t) => 1 - Math.pow(1 - t, 4)
+        });
       } else {
-        const top = target.getBoundingClientRect().top + window.pageYOffset - 72;
+        const top = target.getBoundingClientRect().top + window.pageYOffset + offset;
         window.scrollTo({ top, behavior: reduceMotion ? 'auto' : 'smooth' });
       }
       if (link.classList.contains('skip-link')) {
