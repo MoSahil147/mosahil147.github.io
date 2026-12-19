@@ -130,9 +130,9 @@
       .from('.nav-logo, .nav-container', { autoAlpha: 0, duration: 0.5 }, 0)
       .from('.hero-video', { scale: 1.14, duration: 1.9, ease: 'power2.out' }, 0)
       .from('.hero-title .line > span', { yPercent: 115, duration: 0.9, stagger: 0.08 }, 0.1)
-      .from('.hero-tagline, .hero-actions, .hero-foot', { y: 22, autoAlpha: 0, duration: 0.7, stagger: 0.07 }, 0.3);
+      .from('.hero-tagline, .hero-actions', { y: 22, autoAlpha: 0, duration: 0.7, stagger: 0.07 }, 0.3);
 
-    gsap.to('.hero-inner, .hero-foot', {
+    gsap.to('.hero-inner', {
       yPercent: -14,
       autoAlpha: 0.15,
       ease: 'none',
