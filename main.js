@@ -18,6 +18,24 @@
     if (document.visibilityState === 'visible') ensureVideoPlays();
   });
 
+  /* Pause the hero video when it is scrolled out of view to keep scrolling smooth */
+  if (video && 'IntersectionObserver' in window) {
+    const hero = document.querySelector('.hero');
+    const heroObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            ensureVideoPlays();
+          } else if (!video.paused) {
+            video.pause();
+          }
+        });
+      },
+      { threshold: 0.02 }
+    );
+    if (hero) heroObserver.observe(hero);
+  }
+
   /* ---------- Navigation: mobile toggle + scrolled state ---------- */
   const nav = document.getElementById('nav');
   const navToggle = document.getElementById('navToggle');
@@ -136,19 +154,6 @@
       .from('.hero-video', { scale: 1.14, duration: 1.9, ease: 'power2.out' }, 0)
       .from('.hero-title .line > span', { yPercent: 115, duration: 0.9, stagger: 0.08 }, 0.1)
       .from('.hero-tagline, .hero-actions', { y: 22, autoAlpha: 0, duration: 0.7, stagger: 0.07 }, 0.3);
-
-    gsap.to('.hero-inner', {
-      yPercent: -14,
-      autoAlpha: 0.15,
-      ease: 'none',
-      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
-    });
-
-    gsap.to('.hero-video', {
-      yPercent: 10,
-      ease: 'none',
-      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
-    });
 
     gsap.utils.toArray('.section-title').forEach((title) => {
       gsap.from(title, {

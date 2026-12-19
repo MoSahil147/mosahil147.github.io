@@ -664,9 +664,7 @@ a { color: inherit; }
 }
 
 .nav.is-scrolled {
-  background: rgba(5, 5, 5, 0.8);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
-  backdrop-filter: blur(16px) saturate(140%);
+  background: rgba(5, 5, 5, 0.94);
   border-bottom-color: var(--line);
 }
 
@@ -1555,9 +1553,7 @@ body.cursor-hover .cursor-ring {
     align-items: stretch;
     gap: 0;
     padding: 0.5rem var(--pad-x) 1.25rem;
-    background: rgba(5, 5, 5, 0.97);
-    -webkit-backdrop-filter: blur(18px);
-    backdrop-filter: blur(18px);
+    background: rgba(5, 5, 5, 0.98);
     border-bottom: 1px solid var(--line);
     opacity: 0;
     visibility: hidden;
