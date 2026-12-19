@@ -1597,28 +1597,33 @@ body.cursor-hover .cursor-ring {
     grid-template-columns: 1fr;
     gap: 0.8rem;
   }
-  /* Phones + portrait tablets: show the whole 16:9 video (no cover-crop) */
+  /* Phones + portrait tablets: full-bleed 9:16 hero video with overlaid text (like desktop) */
   .hero {
-    min-height: auto;
-    justify-content: flex-start;
-    padding: 0 0 2.75rem;
+    min-height: 100svh;
+    justify-content: flex-end;
+    padding: calc(var(--nav-h) + 2rem) var(--pad-x) 2.25rem;
     overflow: hidden;
   }
   .hero-video {
-    position: relative;
-    inset: auto;
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 5;
-    max-height: 70svh;
-    margin-top: var(--nav-h);
+    height: 100%;
+    aspect-ratio: auto;
+    max-height: none;
+    margin-top: 0;
     object-fit: cover;
+    object-position: center;
   }
   .hero-scrim {
-    display: none;
+    display: block;
   }
   .hero-inner {
-    padding: 1.75rem var(--pad-x) 0;
+    padding: 0;
+  }
+  .nav-container {
+    max-height: calc(100svh - var(--nav-h));
+    overflow-y: auto;
   }
 }
 
