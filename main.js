@@ -62,13 +62,23 @@
   const progress = document.querySelector('.scroll-progress');
   const navLinks = Array.from(document.querySelectorAll('.nav-container a'));
   const sectionEls = Array.from(document.querySelectorAll('main section[id]'));
+  let sectionTops = [];
+
+  function measureSections() {
+    const y = window.scrollY || window.pageYOffset || 0;
+    sectionTops = sectionEls.map((sec) => ({
+      id: sec.id,
+      top: sec.getBoundingClientRect().top + y
+    }));
+  }
+  measureSections();
 
   function updateActiveNav(y) {
     const probe = y + window.innerHeight * 0.45;
     let currentId = null;
-    sectionEls.forEach((sec) => {
-      if (sec.offsetTop <= probe) currentId = sec.id;
-    });
+    for (let i = 0; i < sectionTops.length; i++) {
+      if (sectionTops[i].top <= probe) currentId = sectionTops[i].id;
+    }
     navLinks.forEach((a) => {
       const isCurrent = Boolean(currentId) && a.getAttribute('href') === `#${currentId}`;
       a.classList.toggle('is-active', isCurrent);
@@ -91,7 +101,10 @@
     updateActiveNav(y);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
+  window.addEventListener('resize', () => {
+    measureSections();
+    onScroll();
+  });
   onScroll();
 
   /* ---------- Motion libraries ---------- */
@@ -223,9 +236,13 @@
       scrollTrigger: { trigger: '.contact', start: 'top 75%', once: true }
     });
 
-    window.addEventListener('load', () => ScrollTrigger.refresh());
+    const refreshLayout = () => {
+      measureSections();
+      ScrollTrigger.refresh();
+    };
+    window.addEventListener('load', refreshLayout);
     if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(() => ScrollTrigger.refresh());
+      document.fonts.ready.then(refreshLayout);
     }
   }
 
