@@ -1573,6 +1573,20 @@ body.cursor-hover .cursor-ring {
     border-bottom: 1px solid var(--line);
   }
   .nav-container a::after { display: none; }
+  .nav-container a.is-active {
+    color: var(--gold);
+    transform: none;
+    padding-left: 1rem;
+  }
+  .nav-container a.is-active::before {
+    content: '';
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 0.6rem;
+    background: var(--gold);
+    transform: rotate(45deg);
+  }
   .about-grid {
     grid-template-columns: 1fr;
   }
@@ -1582,6 +1596,29 @@ body.cursor-hover .cursor-ring {
   .skill-group {
     grid-template-columns: 1fr;
     gap: 0.8rem;
+  }
+  /* Phones + portrait tablets: show the whole 16:9 video (no cover-crop) */
+  .hero {
+    min-height: auto;
+    justify-content: flex-start;
+    padding: 0 0 2.75rem;
+    overflow: hidden;
+  }
+  .hero-video {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    max-height: 70svh;
+    margin-top: var(--nav-h);
+    object-fit: cover;
+  }
+  .hero-scrim {
+    display: none;
+  }
+  .hero-inner {
+    padding: 1.75rem var(--pad-x) 0;
   }
 }
 
@@ -1605,7 +1642,7 @@ body.cursor-hover .cursor-ring {
     grid-column: auto;
   }
   .hero {
-    padding-bottom: 1.75rem;
+    padding-bottom: 2.25rem;
   }
   .hero-foot-note {
     display: none;

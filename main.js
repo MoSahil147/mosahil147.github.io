@@ -170,9 +170,9 @@
 
     gsap.utils.toArray('.section-title').forEach((title) => {
       gsap.from(title, {
-        y: 42,
-        autoAlpha: 0,
-        duration: 0.9,
+        y: 28,
+        autoAlpha: 0.25,
+        duration: 0.8,
         ease: 'power3.out',
         scrollTrigger: { trigger: title, start: 'top 86%', once: true }
       });
@@ -180,15 +180,15 @@
 
     const batchReveal = (selector, vars = {}) => {
       ScrollTrigger.batch(selector, {
-        start: 'top 88%',
+        start: 'top 92%',
         once: true,
         onEnter: (batch) =>
           gsap.from(batch, {
-            y: 44,
-            autoAlpha: 0,
-            duration: 0.85,
+            y: 26,
+            autoAlpha: 0.25,
+            duration: 0.7,
             ease: 'power3.out',
-            stagger: 0.08,
+            stagger: 0.06,
             overwrite: true,
             ...vars
           })
@@ -196,15 +196,15 @@
     };
 
     ScrollTrigger.batch('.project-card', {
-      start: 'top 88%',
+      start: 'top 95%',
       once: true,
       interval: 0.1,
       batchMax: 12,
       onEnter: (batch) =>
         gsap.fromTo(
           batch,
-          { y: 22, autoAlpha: 0 },
-          { y: 0, autoAlpha: 1, duration: 0.75, ease: 'power3.out', stagger: 0, overwrite: true }
+          { y: 16, autoAlpha: 0.25 },
+          { y: 0, autoAlpha: 1, duration: 0.65, ease: 'power3.out', stagger: 0, overwrite: true }
         )
     });
     batchReveal('.experience-item', { stagger: 0.06 });
@@ -220,20 +220,20 @@
       scrollTrigger: { trigger: '.about-grid', start: 'top 80%', once: true }
     });
     gsap.from('.about-content > *', {
-      y: 26,
-      autoAlpha: 0,
-      duration: 0.8,
-      stagger: 0.1,
+      y: 18,
+      autoAlpha: 0.25,
+      duration: 0.7,
+      stagger: 0.08,
       ease: 'power3.out',
-      scrollTrigger: { trigger: '.about-grid', start: 'top 78%', once: true }
+      scrollTrigger: { trigger: '.about-grid', start: 'top 82%', once: true }
     });
     gsap.from('.contact-lead, .contact-email, .contact-icons', {
-      y: 28,
-      autoAlpha: 0,
-      duration: 0.8,
-      stagger: 0.1,
+      y: 18,
+      autoAlpha: 0.25,
+      duration: 0.7,
+      stagger: 0.08,
       ease: 'power3.out',
-      scrollTrigger: { trigger: '.contact', start: 'top 75%', once: true }
+      scrollTrigger: { trigger: '.contact', start: 'top 80%', once: true }
     });
 
     const refreshLayout = () => {

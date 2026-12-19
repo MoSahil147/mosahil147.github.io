@@ -29,7 +29,7 @@
   <meta property="og:image:height" content="630" />
 
   <!-- CSS -->
-  <link rel="stylesheet" href="style.css?v=20261220o" />
+  <link rel="stylesheet" href="style.css?v=20261220s" />
 </head>
 
 <body>
@@ -57,7 +57,8 @@
   <main>
     <!-- Hero -->
     <section class="hero" id="top">
-      <video id="mainVideo" class="hero-video" autoplay loop muted playsinline preload="metadata">
+      <video id="mainVideo" class="hero-video" autoplay loop muted playsinline preload="metadata" poster="assets/images/preview/hero-poster.jpg">
+        <source src="assets/videos/hero-edit-mobile.mp4" type="video/mp4" media="(max-width: 900px)" />
         <source src="assets/videos/hero-edit.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
@@ -87,7 +88,7 @@
     <h2 class="section-title">About Me</h2>
     <div class="about-grid">
       <figure class="about-portrait">
-        <img src="assets/images/profile/Sahil.jpg" alt="Sahil Mohapatra" loading="lazy" decoding="async" />
+        <img src="assets/images/profile/Sahil.jpg" alt="Sahil Mohapatra" decoding="async" />
       </figure>
       <div class="about-content">
         <p class="about-lead">
@@ -114,7 +115,7 @@
 
       <article class="project-card project-card--lg">
         <figure class="project-media">
-          <img src="assets/images/projects/gitflix.png" alt="GitFlix" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/gitflix.png" alt="GitFlix" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">Generative AI · Documentary</p>
@@ -130,7 +131,7 @@
 
       <article class="project-card project-card--lg">
         <figure class="project-media">
-          <img src="assets/images/projects/spendweiss-preview.png" alt="SpendWeiss" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/spendweiss-preview.png" alt="SpendWeiss" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">Multi-Agent · LangGraph</p>
@@ -146,7 +147,7 @@
 
       <article class="project-card project-card--lg">
         <figure class="project-media">
-          <img src="assets/images/projects/DeepFake.webp" alt="Social Media Content Analysis" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/DeepFake.webp" alt="Social Media Content Analysis" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">Multi-Agent · Deepfake Detection</p>
@@ -161,7 +162,7 @@
 
       <article id="proj-wellnessai" class="project-card project-card--lg">
         <figure class="project-media">
-          <img src="assets/images/projects/chat1.jpg" alt="Healthcare AI Assistant using RAG LLMs" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/chat1.jpg" alt="Healthcare AI Assistant using RAG LLMs" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">RAG · Agentic AI</p>
@@ -176,7 +177,7 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/FineTune.jpeg" alt="LLM Fine Tuning" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/FineTune.jpeg" alt="LLM Fine Tuning" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">LoRA · PEFT · TRL</p>
@@ -191,7 +192,7 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/Scuba.jpeg" alt="Scuba-Doo" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/Scuba.jpeg" alt="Scuba-Doo" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">Machine Learning · Live APIs</p>
@@ -207,7 +208,7 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/pic1.jpg" alt="Predictive Analysis" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/pic1.jpg" alt="Predictive Analysis" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">ML · Dashboard</p>
@@ -223,7 +224,7 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/football.jpeg" alt="FootballNotch" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/football.jpeg" alt="FootballNotch" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">macOS App</p>
@@ -238,7 +239,7 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/porsche.png" alt="Icons of Porsche Checklist" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/porsche.png" alt="Icons of Porsche Checklist" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">Web App · Offline</p>
@@ -253,7 +254,7 @@
 
       <article class="project-card">
         <figure class="project-media">
-          <img src="assets/images/projects/pic4.jpg" alt="Music Platform" loading="lazy" decoding="async" />
+          <img src="assets/images/projects/pic4.jpg" alt="Music Platform" decoding="async" />
         </figure>
         <div class="project-info">
           <p class="project-tags">Frontend UI</p>
@@ -477,6 +478,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
-  <script src="main.js?v=20261220o"></script>
+  <script src="main.js?v=20261220r"></script>
 </body>
 </html>
