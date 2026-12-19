@@ -1,6 +1,6 @@
 # Sahil Mohapatra: Portfolio
 
-Personal portfolio website of **Sahil Mohapatra**, AI/ML Engineer at Infinia Technologies (LLM, RAG, Agentic AI) and Computer Science undergraduate at BITS Pilani, Dubai Campus.
+Personal portfolio website of **Sahil Mohapatra**, AI/ML Engineer at Infinia Technologies (LLM, RAG, Agentic AI) and Computer Science graduate from BITS Pilani, Dubai Campus.
 
  **Live site:** [mosahil147.github.io](https://mosahil147.github.io)
 
